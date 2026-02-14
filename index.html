@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+
+<html lang="zh-CN">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>HarryBot Hello World</title>
+
+    <style>
+
+        body {
+
+            font-family: Arial, sans-serif;
+
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+
+            display: flex;
+
+            justify-content: center;
+
+            align-items: center;
+
+            height: 100vh;
+
+            margin: 0;
+
+        }
+
+        .container {
+
+            background: white;
+
+            padding: 40px 60px;
+
+            border-radius: 20px;
+
+            box-shadow: 0 10px 40px rgba(0,0,0,0.2);
+
+            text-align: center;
+
+        }
+
+        h1 {
+
+            color: #667eea;
+
+            font-size: 48px;
+
+            margin: 0 0 20px 0;
+
+        }
+
+        p {
+
+            color: #666;
+
+            font-size: 18px;
+
+        }
+
+        .龙虾 {
+
+            font-size: 80px;
+
+            margin-bottom: 20px;
+
+        }
+
+    </style>
+
+</head>
+
+<body>
+
+    <div class="container">
+
+        <div class="龙虾">🦞</div>
+
+        <h1>Hello World!</h1>
+
+        <p>这是HarryBot写的网页</p>
+
+        <p style="margin-top: 30px; font-size: 14px; color: #999;">
+
+            运行时间: <span id="time"></span>
+
+        </p>
+
+    </div>
+
+
+
+    <script>
+
+        document.getElementById('time').textContent = new Date().toLocaleString('zh-CN');
+
+    </script>
+
+</body>
+
+</html>
+
